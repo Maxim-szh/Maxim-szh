@@ -1,9 +1,5 @@
 <p align="center">
-  <samp>I build little side projects and tinker with embedded systems.</samp>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Maxim-szh/smart-plant-os"><samp>smart-plant-os</samp></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Maxim-szh/cozy-movie"><samp>cozy-movie</samp></a>
+  <img src="./workbench.svg" width="640" alt="A little workbench with a plant, a sleepy pixel cat on the monitor and a microcontroller">
+</p><p align="center">
+  <samp>I work on small side projects and tinker with microcontrollers.</samp>
 </p>
